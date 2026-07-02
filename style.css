@@ -1,0 +1,245 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4F46E5,#9333EA);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.container{
+
+    width:100%;
+    max-width:900px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#333;
+
+}
+
+.input-area{
+
+    display:grid;
+
+    grid-template-columns:2fr 1.5fr auto;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+input{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+button{
+
+    border:none;
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1D4ED8;
+
+}
+
+.status{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+    font-weight:500;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+.task{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#F3F4F6;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:15px;
+
+}
+
+.left{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+.left input{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+.task-name{
+
+    font-weight:500;
+
+    color:#333;
+
+}
+
+.date{
+
+    font-size:13px;
+
+    color:gray;
+
+}
+
+.completed .task-name{
+
+    text-decoration:line-through;
+
+    color:green;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.edit{
+
+    background:#F59E0B;
+
+}
+
+.edit:hover{
+
+    background:#D97706;
+
+}
+
+.delete{
+
+    background:#EF4444;
+
+}
+
+.delete:hover{
+
+    background:#DC2626;
+
+}
+
+@media(max-width:768px){
+
+.input-area{
+
+grid-template-columns:1fr;
+
+}
+
+.status{
+
+flex-direction:column;
+
+gap:10px;
+
+}
+
+.task{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+.actions{
+
+width:100%;
+
+justify-content:flex-end;
+
+}
+
+}
